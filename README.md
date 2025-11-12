@@ -1,0 +1,11 @@
+This project is a turn-based battle simulator built with Python, where players face off against an Evil Wizard using a custom selection of fantasy hero classes. The goal was to design a flexible system that combines object-oriented programming (OOP) with interactive gameplay. This allows for unique character abilities, randomized attacks, healing mechanics, and dynamic combat outcomes.
+
+At the heart of the project lies the Character base class, which defines the shared traits of all playable heroes, including health, attack power, and core actions such as attacking, healing, and viewing stats. From this base, specialized subclasses such as Warrior, Mage, Archer, and Paladin inherit and expand upon these features with their own distinctive play styles and abilities.
+
+Each hero offers a different strategic experience. The Warrior wields brute strength with powerful strikes, while the Mage relies on destructive spells to deal high random damage. The newly introduced Archer brings agility and precision, using abilities like Quick Shot and Evade to stay ahead of the enemy. Meanwhile, the Paladin serves as a tank and healer, blessed with Holy Strike and Divine Shield for both offense and defense.
+
+The Evil Wizard, serving as the enemy AI, regenerates health each turn and counterattacks after the player’s move, ensuring that every battle feels alive and unpredictable. Randomized damage values make combat outcomes more dynamic, while the addition of a healing mechanic and shield abilities allows players to balance offense with survival tactics.
+
+The game loop is structured around player choice — each turn, the player can choose to attack, heal, use a special ability, or review their stats. Victory or defeat messages display at the end of each match, offering a satisfying conclusion to the duel.
+
+Overall, this project demonstrates core Python principles like inheritance, polymorphism, and encapsulation, while also highlighting creativity in designing interactive, replayable systems.
